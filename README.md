@@ -24,7 +24,7 @@ channels, 8 regions, and 5 acquisition channels.
 ## Project structure
 
 ```
-├── app.py                                  # Streamlit dashboard (reads precomputed CSVs)
+├── main.py                                  # Streamlit dashboard (reads precomputed CSVs)
 ├── pipeline.py                             # Offline ML pipeline (run once to regenerate outputs)
 ├── requirements.txt                        # Lightweight deployment deps (dashboard only)
 ├── customer_master.csv                     # Per-customer scored output (segment, CLV, propensity, offer)
@@ -39,7 +39,7 @@ The heavy ML dependencies (`scikit-learn`, `xgboost`, `lifetimes`) are only need
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run main.py
 ```
 
 To regenerate the model outputs from a new dataset:
