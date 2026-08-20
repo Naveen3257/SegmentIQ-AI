@@ -1,0 +1,16 @@
+Feature,Importance
+c_Frequency,0.3907052
+c_CatDiversity,0.14885099
+c_ChannelDiversity,0.07434469
+c_Monetary,0.03952383
+c_DiscountSum,0.035301816
+c_AOV,0.034031097
+Gender_Male,0.03328623
+c_Recency,0.03302037
+Gender_Other,0.03205085
+Age,0.03195654
+Acquisition_Channel_Social Media,0.031670332
+c_Tenure,0.031545423
+Acquisition_Channel_Referral,0.03005198
+Acquisition_Channel_Paid Ads,0.027382419
+Acquisition_Channel_Organic Search,0.026278267

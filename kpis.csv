@@ -1,0 +1,13 @@
+,0
+Total_Customers,10000
+Active_Customers,9142
+Total_Historical_Revenue,1451412257.36
+Total_Predicted_CLV_12M,699543646.9464352
+Avg_CLV_per_Customer,76519.76011227688
+High_Value_Customers,3047
+High_Propensity_Customers,2484
+Propensity_Model_AUC,0.7531318150448585
+At_Risk_Customers,2425
+Champions,1601
+Never_Purchased_Customers,858
+Snapshot_Date,2026-01-01
