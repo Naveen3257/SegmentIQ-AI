@@ -249,7 +249,7 @@ if page == "🏠 Overview":
     with c4:
         kpi_card("Avg CLV / Customer", fmt_inr(kpis['Avg_CLV_per_Customer']), "Next 12 months")
     with c5:
-        kpi_card("Propensity Model AUC", f"{kpis['Propensity_Model_AUC']:.3f}", "Next-90-day purchase model")
+        kpi_card("Propensity Model AUC", f"{float(kpis['Propensity_Model_AUC']):.3f}", "Next-90-day purchase model")
 
     st.markdown("<br>", unsafe_allow_html=True)
     c1, c2, c3 = st.columns(3)
