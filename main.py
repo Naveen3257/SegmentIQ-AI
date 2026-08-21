@@ -44,83 +44,108 @@ SEGMENT_COLORS = {
 st.markdown(f"""
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-    html, body, [class*="css"] {{
-        font-family: 'Inter', sans-serif;
-        color: {TEXT};
-    }}
-    h1, h2, h3, h4 {{
-        font-family: 'Space Grotesk', sans-serif !important;
-        letter-spacing: -0.01em;
-    }}
-   .stApp {{
-    background: {BG};
+   html, body, [class*="css"] {{
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
 }}
-    section[data-testid="stSidebar"] {{
-        background-color: {SURFACE};
-        border-right: 1px solid {BORDER};
-    }}
-    .kpi-card {{
-        background: {SURFACE};
-        border: 1px solid {BORDER};
-        border-radius: 14px;
-        padding: 18px 20px;
-        height: 100%;
-    }}
-    .kpi-label {{
-        color: {MUTED};
-        font-size: 0.78rem;
-        text-transform: uppercase;
-        letter-spacing: 0.06em;
-        margin-bottom: 6px;
-    }}
-    .kpi-value {{
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 1.65rem;
-        font-weight: 700;
-        color: {TEXT};
-    }}
-    .kpi-sub {{
-        color: {MUTED};
-        font-size: 0.75rem;
-        margin-top: 4px;
-    }}
-    .insight-card {{
-        background: {SURFACE};
-        border: 1px solid {BORDER};
-        border-left: 4px solid var(--accent, {GOLD});
-        border-radius: 10px;
-        padding: 16px 18px;
-        margin-bottom: 12px;
-    }}
-    .insight-title {{
-        font-weight: 600;
-        font-size: 0.95rem;
-        margin-bottom: 4px;
-    }}
-    .insight-body {{
-        color: {MUTED};
-        font-size: 0.88rem;
-        line-height: 1.5;
-    }}
-    .offer-card {{
-        background: {SURFACE_2};
-        border: 1px solid {BORDER};
-        border-radius: 12px;
-        padding: 18px 20px;
-    }}
-    .pill {{
-        display: inline-block;
-        padding: 3px 11px;
-        border-radius: 999px;
-        font-size: 0.72rem;
-        font-weight: 600;
-        letter-spacing: 0.02em;
-    }}
-    .stRadio [role="radiogroup"] label {{
-        padding: 4px 0;
-    }}
-    hr {{ border-color: {BORDER}; }}
-    .stDataFrame {{ border-radius: 10px; overflow: hidden; }}
+
+h1, h2, h3, h4 {{
+    font-family: 'Space Grotesk', sans-serif !important;
+    letter-spacing: -0.01em;
+}}
+
+.stApp {{
+    background: var(--background-color);
+    color: var(--text-color);
+}}
+
+section[data-testid="stSidebar"] {{
+    background-color: var(--secondary-background-color);
+    border-right: 1px solid rgba(128,128,128,0.20);
+}}
+
+.kpi-card {{
+    background: var(--secondary-background-color);
+    border: 1px solid rgba(128,128,128,0.20);
+    border-radius: 14px;
+    padding: 18px 20px;
+    height: 100%;
+}}
+
+.kpi-label {{
+    color: var(--text-color);
+    opacity: 0.70;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+}}
+
+.kpi-value {{
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--text-color);
+}}
+
+.kpi-sub {{
+    color: var(--text-color);
+    opacity: 0.65;
+    font-size: 0.75rem;
+    margin-top: 4px;
+}}
+
+.insight-card {{
+    background: var(--secondary-background-color);
+    border: 1px solid rgba(128,128,128,0.20);
+    border-left: 4px solid var(--accent, {GOLD});
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+}}
+
+.insight-title {{
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    color: var(--text-color);
+}}
+
+.insight-body {{
+    color: var(--text-color);
+    opacity: 0.72;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}}
+
+.offer-card {{
+    background: var(--secondary-background-color);
+    border: 1px solid rgba(128,128,128,0.20);
+    border-radius: 12px;
+    padding: 18px 20px;
+}}
+
+.pill {{
+    display: inline-block;
+    padding: 3px 11px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}}
+
+.stRadio [role="radiogroup"] label {{
+    padding: 4px 0;
+}}
+
+hr {{
+    border-color: rgba(128,128,128,0.20);
+}}
+
+.stDataFrame {{
+    border-radius: 10px;
+    overflow: hidden;
+}}
 </style>
 """, unsafe_allow_html=True)
 
