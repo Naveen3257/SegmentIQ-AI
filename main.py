@@ -41,111 +41,109 @@ SEGMENT_COLORS = {
     "Never Purchased": "#443D5C",
 }
 
-st.markdown(f"""
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+st.markdown("""
 <style>
-   html, body, [class*="css"] {{
+html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
-    color: var(--text-color);
-}}
+}
 
-h1, h2, h3, h4 {{
+h1, h2, h3, h4 {
     font-family: 'Space Grotesk', sans-serif !important;
     letter-spacing: -0.01em;
-}}
+}
 
-.stApp {{
+.stApp {
     background: var(--background-color);
     color: var(--text-color);
-}}
+}
 
-section[data-testid="stSidebar"] {{
+section[data-testid="stSidebar"] {
     background-color: var(--secondary-background-color);
     border-right: 1px solid rgba(128,128,128,0.20);
-}}
+}
 
-.kpi-card {{
+.kpi-card {
     background: var(--secondary-background-color);
     border: 1px solid rgba(128,128,128,0.20);
     border-radius: 14px;
     padding: 18px 20px;
     height: 100%;
-}}
+}
 
-.kpi-label {{
+.kpi-label {
     color: var(--text-color);
     opacity: 0.70;
     font-size: 0.78rem;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     margin-bottom: 6px;
-}}
+}
 
-.kpi-value {{
+.kpi-value {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 1.65rem;
     font-weight: 700;
     color: var(--text-color);
-}}
+}
 
-.kpi-sub {{
+.kpi-sub {
     color: var(--text-color);
     opacity: 0.65;
     font-size: 0.75rem;
     margin-top: 4px;
-}}
+}
 
-.insight-card {{
+.insight-card {
     background: var(--secondary-background-color);
     border: 1px solid rgba(128,128,128,0.20);
-    border-left: 4px solid var(--accent, {GOLD});
+    border-left: 4px solid var(--accent-color);
     border-radius: 10px;
     padding: 16px 18px;
     margin-bottom: 12px;
-}}
+}
 
-.insight-title {{
+.insight-title {
     font-weight: 600;
     font-size: 0.95rem;
     margin-bottom: 4px;
     color: var(--text-color);
-}}
+}
 
-.insight-body {{
+.insight-body {
     color: var(--text-color);
     opacity: 0.72;
     font-size: 0.88rem;
     line-height: 1.5;
-}}
+}
 
-.offer-card {{
+.offer-card {
     background: var(--secondary-background-color);
     border: 1px solid rgba(128,128,128,0.20);
     border-radius: 12px;
     padding: 18px 20px;
-}}
+}
 
-.pill {{
+.pill {
     display: inline-block;
     padding: 3px 11px;
     border-radius: 999px;
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.02em;
-}}
+}
 
-.stRadio [role="radiogroup"] label {{
+.stRadio [role="radiogroup"] label {
     padding: 4px 0;
-}}
+}
 
-hr {{
+hr {
     border-color: rgba(128,128,128,0.20);
-}}
+}
 
-.stDataFrame {{
+.stDataFrame {
     border-radius: 10px;
     overflow: hidden;
-}}
+}
 </style>
 """, unsafe_allow_html=True)
 
