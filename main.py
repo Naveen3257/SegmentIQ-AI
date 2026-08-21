@@ -20,12 +20,12 @@ st.set_page_config(
 # ---------------------------------------------------------------------------
 # THEME
 # ---------------------------------------------------------------------------
-BG = "#140F1F"
-SURFACE = "#1E1730"
-SURFACE_2 = "#241C38"
-BORDER = "rgba(255,255,255,0.08)"
-TEXT = "#F2EFEA"
-MUTED = "#A99FC2"
+BG = "#F7F9FC"
+SURFACE = "#FFFFFF"
+SURFACE_2 = "#F1F5F9"
+BORDER = "rgba(15,23,42,0.10)"
+TEXT = "#172033"
+MUTED = "#64748B"
 GOLD = "#E8A33D"      # CLV / value
 TEAL = "#2DD4BF"      # propensity / positive
 CORAL = "#F0654B"     # at-risk / urgent
@@ -52,9 +52,9 @@ st.markdown(f"""
         font-family: 'Space Grotesk', sans-serif !important;
         letter-spacing: -0.01em;
     }}
-    .stApp {{
-        background: linear-gradient(180deg, {BG} 0%, #171025 100%);
-    }}
+   .stApp {{
+    background: {BG};
+}}
     section[data-testid="stSidebar"] {{
         background-color: {SURFACE};
         border-right: 1px solid {BORDER};
