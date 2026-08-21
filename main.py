@@ -221,7 +221,7 @@ with st.sidebar:
     st.markdown(f"""
     <div class="kpi-card">
         <div class="kpi-label">Machine Learning Stack</div>
-        <div style="font-size:0.85rem; line-height:1.9; color:{TEXT};">
+       <div style="font-size:0.85rem; line-height:1.9; color:var(--text-color);">
         📌 CLV Model: <b>BG/NBD + Gamma-Gamma</b><br>
         📌 Segmentation: <b>K-Means (RFM)</b><br>
         📌 Propensity Model: <b>XGBoost</b><br>
